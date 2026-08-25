@@ -15,5 +15,5 @@ A minimal AI chatbot with a Node.js Express backend and a vanilla JavaScript fro
 
 ## Live Deployment
 
-**Frontend:** Coming after deployment  
-**Backend:** Coming after deployment
+**Frontend:** https://dazzling-palmier-04ef78.netlify.app/  
+**Backend:** https://project-engineering-mh7d.onrender.com
